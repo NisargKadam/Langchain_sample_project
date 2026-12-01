@@ -481,6 +481,24 @@ Your repo must contain:
 
 ---
 
+### 25. Sameet Shah — Insurance Claim Letter Writer Agent
+
+**Use Case:** A policyholder describes an incident in plain words (e.g., a damaged phone, a car accident, a hospital stay) along with their policy type. The agent organises the facts of the claim and then writes a formal claim letter to the insurer.
+
+**Tool 1 — `organize_claim_details`**
+- Input: an informal description of the incident, the policy type (health / motor / home / gadget), and any amounts or dates the user remembers
+- Task: Extract the date, location, what happened, the loss or damage, the estimated claim amount, and list the supporting documents the insurer will likely ask for — flag any missing information
+- Output: A structured claim summary with a documents checklist and a list of missing details
+
+**Tool 2 — `write_claim_letter`**
+- Input: the claim summary from Tool 1
+- Task: Write a clear, polite, and factual claim letter with a subject line, policy reference placeholder, incident description, amount claimed, list of attachments, and a request for acknowledgement
+- Output: A ready-to-send claim letter in Markdown
+
+**System Prompt:** The agent acts as an experienced insurance claims assistant who helps people file complete, well-documented claims the first time.
+
+---
+
 ## Evaluation Criteria
 
 | Criteria | Points |
