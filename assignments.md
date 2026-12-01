@@ -481,7 +481,7 @@ Your repo must contain:
 
 ---
 
-### 25. Sameet Shah — Insurance Claim Letter Writer Agent
+### 25. Sameer Shah — Insurance Claim Letter Writer Agent
 
 **Use Case:** A policyholder describes an incident in plain words (e.g., a damaged phone, a car accident, a hospital stay) along with their policy type. The agent organises the facts of the claim and then writes a formal claim letter to the insurer.
 
